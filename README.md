@@ -31,6 +31,8 @@ I design agentic systems around a simple engineering principle:
 
 My work connects **AI engineering, full-stack systems, cloud-native infrastructure, and real business operations**. I focus on the parts that make agents useful beyond a demo: deterministic routing, governed tool access, typed state, evaluation, fallbacks, observability, and human approval boundaries.
 
+Through the **Panaversity hackathon series (H0 to H5)**, I evolved a file watcher into an event-driven, Kubernetes-orchestrated agent platform.
+
 I also lead **Texcot Embroidery Sourcing House**, which gives me direct experience with production, inventory, orders, customers, deadlines, and the realities software must survive outside the codebase.
 
 ---
@@ -61,6 +63,19 @@ Every claim below links to inspectable source code or a live system.
 | Portfolio service tests | **49 tests · blocking CI gate** | [Tests](https://github.com/asadullah48/asadullahshafique_devunity/tree/main/backend/tests) |
 
 > Test counts verified 21 Oct 2026 on main: OrchestratorX 1ca950a, ProtoBridge 3449d8d, GuardrailAI 69dd5d9, portfolio 6bd3c45.
+
+<details>
+<summary>Test rerun commands (run from each repository root)</summary>
+
+- **OrchestratorX**: `pytest -q`
+- **ProtoBridge**: `uv run --extra dev pytest -q`
+- **GuardrailAI**: `pytest -q`
+- **Portfolio backend**: `cd backend && python -m pytest` (PowerShell: `cd backend; python -m pytest`)
+- **Portfolio leads tests**: `npm run test:leads`
+
+Rerun these commands before updating any test count or date.
+
+</details>
 
 ---
 
@@ -166,6 +181,8 @@ flowchart TD
 | System | Outcome | Evidence |
 |---|---|---|
 | [Agentic OS Portfolio](https://asadullahshafique-devunity.vercel.app/) | A portfolio that exposes its architecture, agent runtime, trace model, and source evidence | [Repository](https://github.com/asadullah48/asadullahshafique_devunity) |
+| [Agent Failure Atlas](https://github.com/asadullah48/agent-failure-atlas) | Deterministic synthetic simulation of a duplicate-purchase failure after a lost response, repaired by reconciling before retrying with a stable operation ID (static recording; no live model or real purchases) | [Repository](https://github.com/asadullah48/agent-failure-atlas) |
+| [Muraqib](https://github.com/asadullah48/muraqib) | Synthetic invoice-exception workflow where an agent investigates and proposes while a deterministic commit gate controls protected actions and records evidence | [Repository](https://github.com/asadullah48/muraqib) |
 | [Textile ERP Platform](https://github.com/asadullah48/textile-erp-platform) | Multi-tenant fabric inventory SaaS with PostgreSQL row-level security | [Repository](https://github.com/asadullah48/textile-erp-platform) |
 | [CMT Stitching System](https://github.com/asadullah48/cmt-stitching-system) | Garment production management: orders through dispatch, bills generated on dispatch, party ledgers with oldest-first payment allocation | [Repository](https://github.com/asadullah48/cmt-stitching-system) |
 | [Hackathon Completion Engine](https://github.com/asadullah48/hackathon-completion-engine) | Event-driven AI platform using FastAPI, Kafka, Dapr, Kubernetes, and safety middleware | [Repository](https://github.com/asadullah48/hackathon-completion-engine) |
@@ -196,7 +213,7 @@ Backend          Python · FastAPI · Pydantic · async services
 Frontend         TypeScript · Next.js · React · Tailwind CSS · shadcn/ui
 Data             PostgreSQL · Redis · vector databases
 Infrastructure   Docker · Kubernetes · Dapr · Kafka · GitHub Actions
-Observability    OpenTelemetry · Prometheus · Grafana
+Observability    OpenTelemetry · Prometheus · Grafana · Jaeger · Loki
 Method           Specification-first · evidence-driven · human-governed
 ```
 
