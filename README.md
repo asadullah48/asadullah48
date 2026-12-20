@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Asadullah Shafique — Agentic AI Systems Engineer" width="100%" />
+<img src="assets/banner.svg" alt="Asadullah Shafique — Agentic AI System Engineer" width="100%" />
 
 <div align="center">
 
@@ -12,9 +12,9 @@
 
 <br/>
 
-![Orchestration](https://img.shields.io/badge/ORCHESTRATION-41_TESTS-00E5FF?style=flat-square&labelColor=161B22)
-![Interoperability](https://img.shields.io/badge/MCP_%C3%97_A2A-65_TESTS-8B5CF6?style=flat-square&labelColor=161B22)
-![Guardrails](https://img.shields.io/badge/GUARDRAILS-42_TESTS-22C55E?style=flat-square&labelColor=161B22)
+![Orchestration](https://img.shields.io/badge/ORCHESTRATION-70_TESTS-00E5FF?style=flat-square&labelColor=161B22)
+![Interoperability](https://img.shields.io/badge/MCP_%C3%97_A2A-75_TESTS-8B5CF6?style=flat-square&labelColor=161B22)
+![Guardrails](https://img.shields.io/badge/GUARDRAILS-53_TESTS-22C55E?style=flat-square&labelColor=161B22)
 ![Focus](https://img.shields.io/badge/FOCUS-AGENTIC_AI-F59E0B?style=flat-square&labelColor=161B22)
 
 `Agent Orchestration` · `MCP` · `A2A` · `Guardrails` · `Evaluation` · `Kubernetes`
@@ -33,7 +33,7 @@ My work connects **AI engineering, full-stack systems, cloud-native infrastructu
 
 Through the **Panaversity hackathon series (H0 to H5)**, I evolved a file watcher into an event-driven, Kubernetes-orchestrated agent platform.
 
-I also lead **Texcot Embroidery Sourcing House**, which gives me direct experience with production, inventory, orders, customers, deadlines, and the realities software must survive outside the codebase.
+I also run **Texcot**, a small CMT stitching unit in Karachi with commission-based embroidery sourcing, which gives me direct experience with production, inventory, orders, customers, deadlines, and the realities software must survive outside the codebase.
 
 ---
 
@@ -55,14 +55,14 @@ Every claim below links to inspectable source code or a live system.
 
 | Discipline | Evidence | Inspect |
 |---|---:|---|
-| Deterministic orchestration | **41 tests · 0 API keys** | [OrchestratorX tests](https://github.com/asadullah48/orchestratorx/tree/main/tests) |
-| MCP × A2A interoperability | **65 tests · protocol-level transport** | [ProtoBridge protocols](https://github.com/asadullah48/protobridge/tree/main/src/protobridge/protocols) |
-| Deterministic guardrails | **42 tests · 3 compliance domains** | [GuardrailAI controls](https://github.com/asadullah48/guardrailai/tree/main/guardrailai/guardrails) |
+| Deterministic orchestration | **70 tests · 0 API keys** | [OrchestratorX tests](https://github.com/asadullah48/orchestratorx/tree/main/tests) |
+| MCP × A2A interoperability | **75 tests · protocol-level transport** | [ProtoBridge protocols](https://github.com/asadullah48/protobridge/tree/main/src/protobridge/protocols) |
+| Deterministic guardrails | **53 tests · 3 compliance domains** | [GuardrailAI controls](https://github.com/asadullah48/guardrailai/tree/main/guardrailai/guardrails) |
 | Portfolio agent runtime | **Typed routes · tools · fallbacks** | [Source](https://github.com/asadullah48/asadullahshafique_devunity) · [Live](https://asadullahshafique-devunity.vercel.app/) |
 | Live MCP server | **6 read-only tools · Streamable HTTP** | [Server](https://github.com/asadullah48/asadullahshafique_devunity/blob/main/backend/mcp_server.py) · [Connect](https://asadullahshafique-devunity.vercel.app/#connect-mcp) |
 | Portfolio service tests | **49 tests · blocking CI gate** | [Tests](https://github.com/asadullah48/asadullahshafique_devunity/tree/main/backend/tests) |
 
-> Test counts verified 21 Oct 2026 on main: OrchestratorX 1ca950a, ProtoBridge 3449d8d, GuardrailAI 69dd5d9, portfolio 6bd3c45.
+> Test counts verified 20 Dec 2026 on main: OrchestratorX f077fcc, ProtoBridge 9b43a3d, GuardrailAI ca6edbb, portfolio backend 9d563ea.
 
 <details>
 <summary>Test rerun commands (run from each repository root)</summary>
@@ -228,8 +228,6 @@ The goal is not more isolated prompts. It is reliable systems that help small te
 ## Engineering activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=asadullah48&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=00E5FF&line=8B5CF6&point=FFFFFF&area_color=7C3AED&custom_title=Engineering%20Activity" width="100%" alt="Asadullah Shafique engineering activity graph" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asadullah48/asadullah48/output/github-snake-dark.svg" />
