@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a1628,60:0d2847,100:1f6feb&height=320&section=header&text=Asadullah%20Shafique&fontSize=72&fontColor=e6edf3&animation=fadeIn&fontAlignY=28&desc=Agentic%20AI%20Developer%20%C2%B7%20CMT%20Industry%20Founder%20%C2%B7%20Digital%20Marketing%20Strategist&descAlignY=52&descAlign=50&descSize=17&descColor=7d8590&stroke=58a6ff&strokeWidth=1)
+![Agentic AI System Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a1628,60:0d2847,100:1f6feb&height=320&section=header&text=Asadullah%20Shafique&fontSize=72&fontColor=e6edf3&animation=fadeIn&fontAlignY=28&desc=Agentic%20AI%20System%20Engineer%20%C2%B7%20CMT%20Industry%20Founder%20%C2%B7%20Digital%20Marketing%20Strategist&descAlignY=52&descAlign=50&descSize=17&descColor=7d8590&stroke=58a6ff&strokeWidth=1)
 
 <div align="center">
 
@@ -25,9 +25,11 @@
 
 <div align="center">
 
-> **Agentic AI Developer** at [Panaversity](https://github.com/panaversity) — I build autonomous AI systems that **take action**, not just respond.
+> **Agentic AI System Engineer** at [Panaversity](https://github.com/panaversity) — I build autonomous AI systems that **take action**, not just respond.
 >
 > Completed **6 progressive hackathons** evolving a simple file watcher into a **Kubernetes-orchestrated platform** with Constitutional AI safety, Kafka event streaming, Dapr service mesh, and a Discord bot.
+>
+> Completed the Panaversity hackathon series from **H0 to H5**.
 
 </div>
 
@@ -52,7 +54,7 @@
 ### <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="18"> &nbsp;At a Glance
 
 ```yaml
-role        : Agentic AI Developer @ Panaversity
+role        : Agentic AI System Engineer @ Panaversity
 hackathons  : 6/6 completed (Bronze → Platinum)
 k8s_cluster : 14 services · 6GB · 44% memory
 tests       : 180+ passing
@@ -202,6 +204,15 @@ graph TD
 
 </details>
 
+<br/>
+
+## Selected systems
+
+| System | Description |
+|:-------|:------------|
+| [Agent Failure Atlas](https://github.com/asadullah48/agent-failure-atlas) | A deterministic, synthetic simulation of a duplicate-purchase failure after a lost response, with a repair that reconciles before retrying and keeps a stable operation ID. The GitHub Pages view is a static recording; no live model or real purchases. |
+| [Muraqib](https://github.com/asadullah48/muraqib) | A synthetic invoice-exception flow where an agent investigates and proposes while a deterministic commit gate controls protected actions and records evidence. Uses synthetic data only. |
+
 <details>
 <summary>&ensp;<b>Hackathon Progression — Bronze → Platinum</b></summary>
 
@@ -339,7 +350,7 @@ const techStack = {
     deployment     : ["Vercel (frontend)", "Koyeb (backend)", "Neon (database)"],
     infrastructure : ["Kubernetes", "Docker", "Dapr", "Helm"],
     streaming      : ["Apache Kafka (Strimzi KRaft)"],
-    monitoring     : ["Prometheus", "Grafana", "OpenTelemetry"],
+    monitoring     : ["Prometheus", "Grafana", "OpenTelemetry", "Jaeger", "Loki"],
     cicd           : ["GitHub Actions — test → build → validate → security"],
     bots           : ["discord.py (slash commands)"],
     apis           : ["OpenAI", "Claude (Anthropic)", "Google Gemini"],
@@ -350,6 +361,16 @@ const techStack = {
 ```
 
 </details>
+
+**Test rerun commands** (run each from its repository root):
+
+- OrchestratorX: `pytest -q`
+- ProtoBridge: `uv run --extra dev pytest -q`
+- GuardrailAI: `pytest -q`
+- Portfolio backend: `cd backend; python -m pytest`
+- Portfolio leads tests: `npm run test:leads`
+
+Rerun these commands before updating any test count or date.
 
 <br/>
 
